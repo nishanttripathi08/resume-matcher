@@ -1,4 +1,5 @@
 import re
+from scoring import keyword_score
 
 # skills that have multiple names
 ALIASES = {
@@ -43,3 +44,4 @@ if __name__ == "__main__":
     print("Resume has:", resume_skills)
     print("Matched:", job_skills & resume_skills)
     print("Missing:", job_skills - resume_skills)
+    print(keyword_score(job_skills, resume_skills))
