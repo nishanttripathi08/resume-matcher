@@ -11,3 +11,7 @@ def test_finds_cpp():
 
 def test_c_not_matched_inside_cpp():
     assert "c" not in extract_skills("experience with C++")
+
+def test_alias_maps_to_canonical():
+    assert "postgresql" in extract_skills("I use Postgres")
+    assert "postgres" not in extract_skills("I use Postgres")

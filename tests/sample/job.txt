@@ -1,0 +1,35 @@
+INTRODUCTION: 
+
+Company overview: Founding vision, current state of affairs, size, relevant stats. 
+Role mission: Goals, team, and resources to make it happen. 
+RESPONSIBILITIES:
+
+Designing and developing software: Creating scalable and robust software solutions based on technical requirements.
+Coding and programming: Writing clean, maintainable code using programming languages such as Python, Java, C++, etc.
+Testing and debugging: Conducting thorough testing and debugging to ensure software functionality meets specifications.
+Collaborating with teams: Working closely with product managers, designers, and other developers to understand requirements and deliver solutions.
+Deploying and maintaining applications: Deploying software applications and ensuring they operate correctly in various environments.
+Documenting processes: Documenting software development processes, workflows, and best practices.
+Researching and implementing new technologies: Staying updated with emerging technologies and implementing them to improve software efficiency and performance.
+Supporting and troubleshooting: Providing support to end-users and troubleshooting issues as they arise.
+SKILLS, KNOWLEDGE, AND EXPERIENCE:
+
+Programming Languages: Proficiency in languages like Python, Java, JavaScript, etc.
+Software Development: Understanding of Agile methodologies and best practices.
+Data Structures and Algorithms: Knowledge of fundamental concepts.
+Database Management: Experience with SQL and/or NoSQL databases.
+Web Development: Familiarity with front-end and back-end frameworks.
+Version Control: Proficiency with Git or similar tools.
+Testing and Debugging: Skills in testing frameworks and debugging.
+Problem-Solving: Ability to analyze and solve complex problems.
+Collaboration: Strong teamwork and communication skills.
+ NICE TO HAVE:
+
+Experience with Docker or Kubernetes for scalable deployment.
+GraphQL: Knowledge and implementation for efficient data fetching.
+ypeScript: Proficiency in TypeScript for front-end development.
+Microservices Architecture: Understanding and implementation for scalable applications.
+Mobile App Development:  Previous experience in developing or integrating mobile applications.
+Open-Source Contributions: Involvement in open-source projects, showcasing collaboration and community engagement.
+Full-Stack Development: Certifications or training demonstrating proficiency in both front-end and back-end development or in a related field
+Additional Languages: Proficiency in complementary programming languages beyond the core stack.

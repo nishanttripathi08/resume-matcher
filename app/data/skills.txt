@@ -31,7 +31,6 @@ spring boot
 rest apis
 graphql
 postgresql
-postgres
 mysql
 sqlite
 mongodb

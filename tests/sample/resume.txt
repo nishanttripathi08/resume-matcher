@@ -1,0 +1,45 @@
+Education
+University of Texas at Austin Austin, TX
+Bachelor of Science in Computer Science | GPA: 4.0/4.0 Aug. 2026 – May 2030
+– Relevant Coursework: Data Structures and Algorithms, Discrete Mathematics, Linear Algebra
+Emerson High School McKinney, TX
+High School Diploma; GPA: 4.0/4.0 Aug. 2022 – May 2026
+Experience
+Tutor Sept. 2025 – April 2026
+iCode McKinney, TX
+– Taught Python programming and Arduino concepts to K-12 students in classes of up to 4
+– Guided students through independent programming labs and problem-solving activites
+– Provided individualized instruction and support based on students’ learning needs
+Center Assistant July 2025 – Aug. 2025
+Kumon McKinney, TX
+– Tutored students in mathematics and reading, providing individualized academic support
+– Monitored student progress and adjusted instruction based on performance
+– Evaluated and graded student assignments accurately and efficiently
+Projects
+Course Advisor Website | HTML, CSS, JavaScript, Vercel June 2026
+– Built and deployed an interactive quiz-based web application that helps students compare two courses based on
+their responses
+– Implemented dynamic question handling and user interaction using JavaScript
+Github User Activity CLI | Python, REST API, JSON, urllib August 2026
+– Built a Python command-line application that retrieves and displays recent GitHub user activity using the Github
+REST API
+– Parsed JSON API responses and handled HTTP and network errors using Python’s urllib library
+Personal Portfolio Website | HTML, CSS, Vercel May 2026
+– Designed and deployed a responsive personal portfolio website to showcase projects, technical skills, and
+background information
+– Implemented responsive layouts and navigation using HTML and CSS
+Leadership & Involvement
+Technical Team Member Aug. 2024 – Feb. 2026
+FTC - Retro Raiders McKinney, TX
+– Programmed and tested robot functionality in Java for FTC competitions
+– Collaborated with mechanical and technical team members to troubleshoot and solve engineering challenges
+– Contributed to a team that placed 9th out of 37 teams at the LCQ tournament
+Historian Aug. 2025 – May 2026
+Emerson Computer Science Club McKinney, TX
+– Managed the club’s Instagram account and created social media content for club events
+– Documented club events through photography and organized media for future use
+– Assisted with technical workshops and helped 10+ members develop programming and technical skills
+Technical Skills
+Languages: Python, Java, JavaScript, HTML/CSS
+Tools: Git, GitHub, REST APIs, JSON, Vercel
+Libraries: NumPy, pandas, Matplotlib
