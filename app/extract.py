@@ -1,5 +1,4 @@
 import re
-from scoring import keyword_score
 
 # skills that have multiple names
 ALIASES = {
@@ -21,6 +20,7 @@ def load_skills():
             skills.append(line.lower().strip())
     return skills
 
+# extracts all skills from text and returns a set
 def extract_skills(text):
     text = text.lower()
     found = set()
@@ -44,4 +44,3 @@ if __name__ == "__main__":
     print("Resume has:", resume_skills)
     print("Matched:", job_skills & resume_skills)
     print("Missing:", job_skills - resume_skills)
-    print(keyword_score(job_skills, resume_skills))
