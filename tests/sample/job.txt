@@ -27,7 +27,7 @@ Collaboration: Strong teamwork and communication skills.
 
 Experience with Docker or Kubernetes for scalable deployment.
 GraphQL: Knowledge and implementation for efficient data fetching.
-ypeScript: Proficiency in TypeScript for front-end development.
+TypeScript: Proficiency in TypeScript for front-end development.
 Microservices Architecture: Understanding and implementation for scalable applications.
 Mobile App Development:  Previous experience in developing or integrating mobile applications.
 Open-Source Contributions: Involvement in open-source projects, showcasing collaboration and community engagement.
